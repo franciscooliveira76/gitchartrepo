@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  demochart:
+  - apiVersion: v2
+    appVersion: 1.16.0
+    created: "2026-04-06T10:15:16.028212457+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 6db545bbba55e2fa2bd57de0e421d104f19db6111889f6a9c4bbb4e1c49cea78
+    name: demochart
+    type: application
+    urls:
+    - https://franciscooliveira76.github.io/gitchartrepo/demochart-0.1.0.tgz
+    version: 0.1.0
+generated: "2026-04-06T10:15:16.027265426+01:00"
